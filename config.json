@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "joschi/setup-jdk",
+    "synced_tag": "v2.5.1",
+    "synced_commit": "fdc8726d3eaee700a67647704c396f71fe773eed",
+    "archived": true
+  }
+}

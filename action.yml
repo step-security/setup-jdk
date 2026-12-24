@@ -66,6 +66,13 @@ inputs:
   overwrite-settings:
     description: 'Overwrite the settings.xml file if it exists. Default is "true".'
     required: false
+  verify-signature:
+    description: 'Verify the GPG signature of the downloaded JDK against the
+       Adoptium signing key (3B04D753C9050D9A5D343F39843C48A565F8F04B) and fail
+       the step if it does not match. Requires gpg on the runner. Applies to
+       downloads only, not to jdkFile. Default: "false"'
+    required: false
+    default: 'false'
 outputs:
   path:
     description: 'Path to where the java environment has been installed (same as $JAVA_HOME)'

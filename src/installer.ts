@@ -7,6 +7,7 @@ import * as path from 'path';
 import * as semver from 'semver';
 import * as tc from '@actions/tool-cache';
 import * as util from './util';
+import * as signature from './signature';
 
 const IS_WINDOWS = util.isWindows();
 const IS_MACOS = util.isDarwin();
@@ -339,7 +340,8 @@ export async function getAdoptOpenJDK(
   arch: string,
   heap_size: string,
   release: string,
-  jdkFile: string
+  jdkFile: string,
+  verifySignature = false
 ): Promise<void> {
   return downloadJavaBinary(
     release_type,
@@ -350,7 +352,8 @@ export async function getAdoptOpenJDK(
     arch,
     heap_size,
     release,
-    jdkFile
+    jdkFile,
+    verifySignature
   );
 }
 
@@ -400,7 +403,8 @@ async function downloadJavaBinary(
   arch: string,
   heap_size: string,
   release: string,
-  jdkFile: string
+  jdkFile: string,
+  verifySignature: boolean
 ): Promise<void> {
   const normalizedArchitecture = architectureAliases.get(arch) || arch;
   const normalizedVersion = version.replace('openjdk', '');
@@ -433,8 +437,19 @@ async function downloadJavaBinary(
         release
       );
       core.debug(`AdoptOpenJDK URL: ${url}`);
-      jdkFile = await tc.downloadTool(url);
+      if (verifySignature) {
+        const releaseUrl = await signature.resolveReleaseUrl(url);
+        core.info(`Downloading ${releaseUrl}`);
+        jdkFile = await tc.downloadTool(releaseUrl);
+        await signature.verifyAdoptiumSignature(jdkFile, `${releaseUrl}.sig`);
+      } else {
+        jdkFile = await tc.downloadTool(url);
+      }
       compressedFileExtension = IS_WINDOWS ? '.zip' : '.tar.gz';
+    } else if (verifySignature) {
+      core.warning(
+        "Input 'verify-signature' applies only to downloaded JDKs. The local 'jdkFile' was not verified."
+      );
     }
 
     compressedFileExtension = compressedFileExtension || getFileEnding(jdkFile);

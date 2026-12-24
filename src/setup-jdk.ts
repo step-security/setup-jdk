@@ -87,6 +87,10 @@ async function run() {
         required: true
       }) || 'jdk';
     const jdkFile = core.getInput(constants.INPUT_JDK_FILE, {required: false});
+    // Verify the downloaded JDK's GPG signature against the pinned Adoptium key.
+    const verifySignature =
+      core.getInput(constants.INPUT_VERIFY_SIGNATURE, {required: false}) ===
+      'true';
 
     await installer.getAdoptOpenJDK(
       release_type,
@@ -96,7 +100,8 @@ async function run() {
       arch,
       heap_size,
       release,
-      jdkFile
+      jdkFile,
+      verifySignature
     );
 
     const matchersPath = path.join(__dirname, '..', '..', '.github');

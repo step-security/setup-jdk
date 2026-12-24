@@ -69939,6 +69939,52 @@ exports.JSONWriter = JSONWriter_1.JSONWriter;
 
 /***/ }),
 
+/***/ 7066:
+/***/ ((__unused_webpack_module, exports) => {
+
+"use strict";
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.ADOPTIUM_KEY_FINGERPRINT = exports.ADOPTIUM_PUBLIC_KEY = void 0;
+// Adoptium GPG signing key (fingerprint: 3B04D753C9050D9A5D343F39843C48A565F8F04B)
+// Same key block that actions/setup-java bundles (src/distributions/temurin/adoptium-key.ts, MIT).
+// Retrieved from: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x3B04D753C9050D9A5D343F39843C48A565F8F04B
+exports.ADOPTIUM_PUBLIC_KEY = `-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+xsBNBGGTvTQBCAC6ey144n7CG8foafF6mwgIBN1fIm1ILZDuGS4tMr0/XI8pgJnT
+QvsPxZWEvtSm7bEMObzEoZJcXwjBcJl1B0ui8k5kHMTI75gCmZPsoKLFWIEpuRBQ
+PBocusw80apDmLnNDQLVQvDFtEua5gaNa/fRw9YsmBoXBqvgrjFUIdGyWoQvH5+a
+9OYlWD9n5VV0gnVMb+aclwVzB/zJw3kHGSgzuMtlAHeQiah7Y8yomQn/UIX8yqDf
++11sP3+c87YcjkRqImRTtmKEDcEtGPAIXC6SYA+uEEkbYE0Fy0chkvtnVWJ597fa
+Epai4rnICU8zoJ6X5z3v1aM2WerhX9oq9X8PABEBAAHNQEFkb3B0aXVtIEdQRyBL
+ZXkgKERFQi9SUE0gU2lnbmluZyBLZXkpIDx0ZW11cmluLWRldkBlY2xpcHNlLm9y
+Zz7CwJIEEwEIADwWIQQ7BNdTyQUNml00PzmEPEilZfjwSwUCYZO9NAIbAwULCQgH
+AgMiAgEGFQoJCAsCBBYCAwECHgcCF4AACgkQhDxIpWX48Et4AggAjjJzYWuKV3nG
+7ngInngl8G/m9JoHr7BmwgcQXYhdy5hVkMcUx5JLeXz2LMBUH/F2nD595hgjMabk
+kVib20X8lq9RsNbdfc2hBcWU6qyHKxsIqT4boI2/XDyEzzMyyZWWNGo/27Ci7Xmj
+pWu31nh0pDdPqdyWDIKojbVVnxlCRY8as8Sm+1ufi709KCi4MuwHNsUlCSwb/fju
+NKeHkrHbLcHKUUIEcmTSKRWrpMYBzm1HYOGBz4xPuELwUfUp71ehfoyBZlp6RDRf
+l5TYI1FmCyHuvjNhrJgWv7bOTcf8yObGY+TEUhzc4xQqCrF4ur9d3opvsuPBQsv+
+Klqi5KSZgs7ATQRhk700AQgAq14okly8cFrpYVenEQPiB75AUZfKRpMduiR6IxAj
+SKcH7aSoFZ9AubUEBVpZsyT5svxoEPe1i4TdbF+m9FGy42EcOlLa3ArLTj5H8FRl
+UdGZB9I5mk4GptOzPM+aHMMu92vW/ZwjuS8DvOiQSp+cUmG1EqOMJSM7e/4BM71z
+E+OKaVJCj79pEzhG3SK/IC/OlxxyETT66NSfYJd7Sw5R6Vr19am/uNU690W0CJ+q
+VQeFpmDMr7LnfdFRIh+lJe05+PvWXeidkGjox5cbG52wf8aRIR/FgkfcFvqRMN1f
+B+dVOWueloUeVAnzcUznOKmUEs7LP9ObJhYHHgup4IAU2wARAQABwsB2BBgBCAAg
+FiEEOwTXU8kFDZpdND85hDxIpWX48EsFAmGTvTQCGwwACgkQhDxIpWX48EvXHQf/
+Q0nZsGDXnZHiBoojeSdpkO7WBjMIP3w1GdLvRpPQrS8TfOPbZuoevzCNh38Y3gwF
+yelJspvzDQrBXhgkzAGlucYg8Y7KHa5Ebm7iDgMzc37L1hYSZTYCqwd7aowfgy34
+hOk3B67LffkJpIh738Oa9CtlwxQ9xcytmBmQ1fBBOwm/9IhAwHPQuydYIs4DxWbj
+0MGSP4fDntU7e4UjsHNmhudDcYol0FaqdHHIIB9C/G4CzetRwHFOn3b4JwXMU7YU
+6aJA3mXhi3hggMC3wkT2HHZ/TquuOdNc02fypWOCDOHz0alBBJNqoVUNFNqU3tfJ
+wI4qF/KKq9BfyfucAs0ykA==
+=XLag
+-----END PGP PUBLIC KEY BLOCK-----`;
+exports.ADOPTIUM_KEY_FINGERPRINT = '3B04D753C9050D9A5D343F39843C48A565F8F04B';
+
+
+/***/ }),
+
 /***/ 9081:
 /***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
 
@@ -70067,7 +70113,7 @@ function write(directory, settings, overwriteSettings) {
 "use strict";
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.STATE_GPG_PRIVATE_KEY_FINGERPRINT = exports.INPUT_DEFAULT_GPG_PASSPHRASE = exports.INPUT_DEFAULT_GPG_PRIVATE_KEY = exports.INPUT_OVERWRITE_SETTINGS = exports.INPUT_RELEASE = exports.INPUT_HEAP_SIZE = exports.INPUT_OPENJDK_IMPL = exports.INPUT_RELEASE_TYPE = exports.INPUT_GPG_PASSPHRASE = exports.INPUT_GPG_PRIVATE_KEY = exports.INPUT_SETTINGS_PATH = exports.INPUT_SERVER_PASSWORD = exports.INPUT_SERVER_USERNAME = exports.INPUT_SERVER_ID = exports.INPUT_JDK_FILE = exports.INPUT_JAVA_PACKAGE = exports.INPUT_ARCHITECTURE = exports.INPUT_JAVA_VERSION = exports.INPUT_VERSION = void 0;
+exports.STATE_GPG_PRIVATE_KEY_FINGERPRINT = exports.INPUT_DEFAULT_GPG_PASSPHRASE = exports.INPUT_DEFAULT_GPG_PRIVATE_KEY = exports.INPUT_VERIFY_SIGNATURE = exports.INPUT_OVERWRITE_SETTINGS = exports.INPUT_RELEASE = exports.INPUT_HEAP_SIZE = exports.INPUT_OPENJDK_IMPL = exports.INPUT_RELEASE_TYPE = exports.INPUT_GPG_PASSPHRASE = exports.INPUT_GPG_PRIVATE_KEY = exports.INPUT_SETTINGS_PATH = exports.INPUT_SERVER_PASSWORD = exports.INPUT_SERVER_USERNAME = exports.INPUT_SERVER_ID = exports.INPUT_JDK_FILE = exports.INPUT_JAVA_PACKAGE = exports.INPUT_ARCHITECTURE = exports.INPUT_JAVA_VERSION = exports.INPUT_VERSION = void 0;
 exports.INPUT_VERSION = 'version';
 exports.INPUT_JAVA_VERSION = 'java-version';
 exports.INPUT_ARCHITECTURE = 'architecture';
@@ -70084,6 +70130,7 @@ exports.INPUT_OPENJDK_IMPL = 'openjdk_impl';
 exports.INPUT_HEAP_SIZE = 'heap_size';
 exports.INPUT_RELEASE = 'release';
 exports.INPUT_OVERWRITE_SETTINGS = 'overwrite-settings';
+exports.INPUT_VERIFY_SIGNATURE = 'verify-signature';
 exports.INPUT_DEFAULT_GPG_PRIVATE_KEY = undefined;
 exports.INPUT_DEFAULT_GPG_PASSPHRASE = 'GPG_PASSPHRASE';
 exports.STATE_GPG_PRIVATE_KEY_FINGERPRINT = 'gpg-private-key-fingerprint';
@@ -70229,6 +70276,7 @@ const path = __importStar(__nccwpck_require__(6928));
 const semver = __importStar(__nccwpck_require__(9318));
 const tc = __importStar(__nccwpck_require__(3472));
 const util = __importStar(__nccwpck_require__(4527));
+const signature = __importStar(__nccwpck_require__(8569));
 const IS_WINDOWS = util.isWindows();
 const IS_MACOS = util.isDarwin();
 const toolName = 'AdoptOpenJDK';
@@ -70494,9 +70542,9 @@ function getOsString(platform) {
 function getCacheVersionSpec(release_type, version, image_type, jvm_impl, os, arch, heap_size, release) {
     return `1.0.0-${release_type}-${version}-${image_type}-${jvm_impl}-${os}-${arch}-${heap_size}-${release}`;
 }
-function getAdoptOpenJDK(release_type, version, image_type, jvm_impl, arch, heap_size, release, jdkFile) {
-    return __awaiter(this, void 0, void 0, function* () {
-        return downloadJavaBinary(release_type, version, image_type, jvm_impl, os, arch, heap_size, release, jdkFile);
+function getAdoptOpenJDK(release_type_1, version_1, image_type_1, jvm_impl_1, arch_1, heap_size_1, release_1, jdkFile_1) {
+    return __awaiter(this, arguments, void 0, function* (release_type, version, image_type, jvm_impl, arch, heap_size, release, jdkFile, verifySignature = false) {
+        return downloadJavaBinary(release_type, version, image_type, jvm_impl, os, arch, heap_size, release, jdkFile, verifySignature);
     });
 }
 function getAdoptOpenJdkUrl(release_type, version, image_type, jvm_impl, os, arch, heap_size, release) {
@@ -70525,7 +70573,7 @@ function getJdkDirectory(destinationFolder) {
         return jdkRoot;
     }
 }
-function downloadJavaBinary(release_type, version, image_type, jvm_impl, os, arch, heap_size, release, jdkFile) {
+function downloadJavaBinary(release_type, version, image_type, jvm_impl, os, arch, heap_size, release, jdkFile, verifySignature) {
     return __awaiter(this, void 0, void 0, function* () {
         const normalizedArchitecture = architectureAliases.get(arch) || arch;
         const normalizedVersion = version.replace('openjdk', '');
@@ -70540,8 +70588,19 @@ function downloadJavaBinary(release_type, version, image_type, jvm_impl, os, arc
                 core.debug('Downloading JDK from AdoptOpenJDK');
                 const url = getAdoptOpenJdkUrl(release_type, normalizedVersion, image_type, jvm_impl, os, normalizedArchitecture, heap_size, release);
                 core.debug(`AdoptOpenJDK URL: ${url}`);
-                jdkFile = yield tc.downloadTool(url);
+                if (verifySignature) {
+                    const releaseUrl = yield signature.resolveReleaseUrl(url);
+                    core.info(`Downloading ${releaseUrl}`);
+                    jdkFile = yield tc.downloadTool(releaseUrl);
+                    yield signature.verifyAdoptiumSignature(jdkFile, `${releaseUrl}.sig`);
+                }
+                else {
+                    jdkFile = yield tc.downloadTool(url);
+                }
                 compressedFileExtension = IS_WINDOWS ? '.zip' : '.tar.gz';
+            }
+            else if (verifySignature) {
+                core.warning("Input 'verify-signature' applies only to downloaded JDKs. The local 'jdkFile' was not verified.");
             }
             compressedFileExtension = compressedFileExtension || getFileEnding(jdkFile);
             let tempDir = path.join(tempDirectory, 'adoptopenjdk_' + Math.floor(Math.random() * 2000000000));
@@ -70689,7 +70748,10 @@ function run() {
                 required: true
             }) || 'jdk';
             const jdkFile = core.getInput(constants.INPUT_JDK_FILE, { required: false });
-            yield installer.getAdoptOpenJDK(release_type, javaVersion, javaPackage, openjdk_impl, arch, heap_size, release, jdkFile);
+            // Verify the downloaded JDK's GPG signature against the pinned Adoptium key.
+            const verifySignature = core.getInput(constants.INPUT_VERIFY_SIGNATURE, { required: false }) ===
+                'true';
+            yield installer.getAdoptOpenJDK(release_type, javaVersion, javaPackage, openjdk_impl, arch, heap_size, release, jdkFile, verifySignature);
             const matchersPath = path.join(__dirname, '..', '..', '.github');
             console.log(`##[add-matcher]${path.join(matchersPath, 'java.json')}`);
             const id = core.getInput(constants.INPUT_SERVER_ID, { required: false });
@@ -70721,6 +70783,192 @@ function run() {
     });
 }
 run();
+
+
+/***/ }),
+
+/***/ 8569:
+/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+
+"use strict";
+
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, generator) {
+    function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
+    return new (P || (P = Promise))(function (resolve, reject) {
+        function fulfilled(value) { try { step(generator.next(value)); } catch (e) { reject(e); } }
+        function rejected(value) { try { step(generator["throw"](value)); } catch (e) { reject(e); } }
+        function step(result) { result.done ? resolve(result.value) : adopt(result.value).then(fulfilled, rejected); }
+        step((generator = generator.apply(thisArg, _arguments || [])).next());
+    });
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.isGitHubReleaseAsset = isGitHubReleaseAsset;
+exports.resolveReleaseUrl = resolveReleaseUrl;
+exports.toGpgPath = toGpgPath;
+exports.hasValidSignatureFrom = hasValidSignatureFrom;
+exports.isGpgAvailable = isGpgAvailable;
+exports.verifyAdoptiumSignature = verifyAdoptiumSignature;
+const core = __importStar(__nccwpck_require__(7484));
+const exec = __importStar(__nccwpck_require__(5236));
+const fs = __importStar(__nccwpck_require__(9896));
+const httpm = __importStar(__nccwpck_require__(4844));
+const io = __importStar(__nccwpck_require__(4994));
+const path = __importStar(__nccwpck_require__(6928));
+const tc = __importStar(__nccwpck_require__(3472));
+const util = __importStar(__nccwpck_require__(4527));
+const adoptium_key_1 = __nccwpck_require__(7066);
+const MAX_REDIRECTS = 5;
+// The AdoptOpenJDK/Adoptium binary API answers with redirects:
+//   api.adoptopenjdk.net -> api.adoptium.net -> github.com/<org>/<repo>/releases/download/<tag>/<file>
+//   -> release-assets.githubusercontent.com (short-lived signed URL)
+// The GitHub release URL is the one Adoptium publishes a detached `.sig` next to,
+// so stop there and return it.
+function isGitHubReleaseAsset(url) {
+    try {
+        const parsed = new URL(url);
+        return (parsed.protocol === 'https:' &&
+            parsed.hostname === 'github.com' &&
+            parsed.pathname.includes('/releases/download/'));
+    }
+    catch (_a) {
+        return false;
+    }
+}
+function resolveReleaseUrl(apiUrl_1) {
+    return __awaiter(this, arguments, void 0, function* (apiUrl, http = new httpm.HttpClient('setup-jdk', undefined, {
+        allowRedirects: false,
+        allowRetries: true,
+        maxRetries: 3
+    })) {
+        let current = apiUrl;
+        for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
+            if (isGitHubReleaseAsset(current)) {
+                return current;
+            }
+            const response = yield http.head(current);
+            const status = response.message.statusCode || 0;
+            const location = response.message.headers['location'];
+            response.message.resume();
+            if (status < 300 || status > 399 || !location) {
+                throw new Error(`Could not resolve a GitHub release URL for ${apiUrl}: '${current}' answered HTTP ${status} without a redirect.`);
+            }
+            current = new URL(location, current).toString();
+        }
+        throw new Error(`Could not resolve a GitHub release URL for ${apiUrl}: more than ${MAX_REDIRECTS} redirects.`);
+    });
+}
+// The Git-bundled gpg on Windows is MSYS2-based and expects POSIX paths.
+function toGpgPath(p) {
+    if (process.platform !== 'win32')
+        return p;
+    return p
+        .replace(/\\/g, '/')
+        .replace(/^([A-Za-z]):\//, (_, drive) => `/${drive.toLowerCase()}/`);
+}
+// `[GNUPG:] VALIDSIG <signing-key-fpr> ... <primary-key-fpr>` is printed only for a
+// good signature. Accept it only when it chains to the pinned Adoptium key.
+function hasValidSignatureFrom(statusOutput, fingerprint) {
+    const expected = fingerprint.toUpperCase();
+    return statusOutput.split(/\r?\n/).some(line => {
+        const parts = line.trim().split(/\s+/);
+        if (parts[0] !== '[GNUPG:]' || parts[1] !== 'VALIDSIG')
+            return false;
+        const signingKey = (parts[2] || '').toUpperCase();
+        const primaryKey = (parts[11] || '').toUpperCase();
+        return signingKey === expected || primaryKey === expected;
+    });
+}
+function isGpgAvailable() {
+    return __awaiter(this, void 0, void 0, function* () {
+        return Boolean(yield io.which('gpg', false));
+    });
+}
+function verifyAdoptiumSignature(archivePath, signatureUrl) {
+    return __awaiter(this, void 0, void 0, function* () {
+        if (!(yield isGpgAvailable())) {
+            throw new Error("Input 'verify-signature' is enabled, but gpg was not found on the runner.");
+        }
+        const signaturePath = yield tc.downloadTool(signatureUrl);
+        // macOS limits the gpg-agent socket path to 104 bytes, which RUNNER_TEMP can exceed.
+        const tempRoot = process.platform === 'darwin' ? '/tmp' : util.getTempDir();
+        const gpgHome = fs.mkdtempSync(path.join(tempRoot, 'setup-jdk-gpg-'));
+        if (process.platform !== 'win32') {
+            fs.chmodSync(gpgHome, 0o700);
+        }
+        try {
+            const keyFile = path.join(gpgHome, 'adoptium.asc');
+            fs.writeFileSync(keyFile, adoptium_key_1.ADOPTIUM_PUBLIC_KEY, { encoding: 'utf-8' });
+            yield exec.exec('gpg', [
+                '--homedir',
+                toGpgPath(gpgHome),
+                '--batch',
+                '--import',
+                toGpgPath(keyFile)
+            ], { silent: true });
+            let status = '';
+            const exitCode = yield exec.exec('gpg', [
+                '--homedir',
+                toGpgPath(gpgHome),
+                '--batch',
+                '--status-fd',
+                '1',
+                '--verify',
+                toGpgPath(signaturePath),
+                toGpgPath(archivePath)
+            ], {
+                silent: true,
+                ignoreReturnCode: true,
+                listeners: {
+                    stdout: (data) => {
+                        status += data.toString();
+                    }
+                }
+            });
+            if (exitCode !== 0 ||
+                !hasValidSignatureFrom(status, adoptium_key_1.ADOPTIUM_KEY_FINGERPRINT)) {
+                throw new Error(`Signature verification failed for ${signatureUrl}. The downloaded JDK is not signed by the Adoptium key ${adoptium_key_1.ADOPTIUM_KEY_FINGERPRINT}.`);
+            }
+            core.info(`Verified the JDK signature against the Adoptium key ${adoptium_key_1.ADOPTIUM_KEY_FINGERPRINT}.`);
+        }
+        finally {
+            yield io.rmRF(gpgHome);
+            yield io.rmRF(signaturePath);
+        }
+    });
+}
 
 
 /***/ }),

@@ -14,6 +14,7 @@ export const INPUT_OPENJDK_IMPL = 'openjdk_impl';
 export const INPUT_HEAP_SIZE = 'heap_size';
 export const INPUT_RELEASE = 'release';
 export const INPUT_OVERWRITE_SETTINGS = 'overwrite-settings';
+export const INPUT_VERIFY_SIGNATURE = 'verify-signature';
 
 export const INPUT_DEFAULT_GPG_PRIVATE_KEY = undefined;
 export const INPUT_DEFAULT_GPG_PASSPHRASE = 'GPG_PASSPHRASE';

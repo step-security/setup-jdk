@@ -45,6 +45,22 @@ Examples of version specifications that the java-version parameter will accept:
 
   e.g. ```6, 7, 8, 9, 10, 11, 12, 13, ...```
 
+## Verify the JDK signature
+Set `verify-signature: true` to check the downloaded JDK against Adoptium's GPG signing key
+(`3B04 D753 C905 0D9A 5D34 3F39 843C 48A5 65F8 F04B`). The action downloads the release file and its
+`.sig` from the Adoptium GitHub release, verifies the signature with the key bundled in the action,
+and fails the step if the file was not signed by that key. It needs `gpg` on the runner, which GitHub-hosted
+runners have. A local `jdkFile` is not verified.
+```yaml
+steps:
+- uses: actions/checkout@v6
+- uses: step-security/setup-jdk@v2
+  with:
+    java-version: '21'
+    verify-signature: true
+- run: java -version
+```
+
 ## Local file
 ```yaml
 steps:
